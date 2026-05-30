@@ -1,0 +1,41 @@
+{
+    "name": "ra7/helper_logger",
+    "description": "Logging system",
+    "type": "library",
+    "keywords": [
+        "logger",
+        "logging",
+        "log",
+        "ra7-ofl",
+        "ra7",
+        "Ruslan_A7"
+    ],
+    "homepage": "https://dev.iuid.cc/projects/framework/helper/logger",
+    "license": "proprietary",
+    "_comment": [
+        "License: RA7 Open Free License <https://ra7.iuid.cc/LICENSE>"
+    ],
+    "authors": [
+        {
+            "name": "Ruslan_A7 (RA7)",
+            "homepage": "https://ra7.iuid.cc",
+            "role": "Developer"
+        }
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "RA7\\Framework\\Helper\\Logger\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.4",
+        "ra7/utils_normalizers": "*",
+        "ra7/utils_filesystem": "*",
+        "ra7/system_enums": "*",
+        "ra7/system_exception": "*",
+        "ra7/structure_singleton": "*",
+        "ra7/system_config": "*"
+    }
+}
